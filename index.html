@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BigChange Solution Proposal & Executive Summary | Fusion</title>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fontAs.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bc: {
+              navy: '#0D1B4B',
+              navyLight: '#152865',
+              blue: '#1E40C8',
+              sky: '#3A8BFF',
+              lightSky: '#EEF5FF',
+              slate: '#F8FAFC',
+              border: '#E2E8F0'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #1E293B;
+      background-color: #F8FAFC;
+    }
+    .custom-shadow {
+      box-shadow: 0 8px 24px -6px rgba(13, 27, 75, 0.07), 0 2px 6px -1px rgba(13, 27, 75, 0.04);
+    }
+    .nav-tab.active {
+      background-color: #1E40C8;
+      color: #FFFFFF;
+      border-color: #1E40C8;
+    }
+    .nav-tab.active .tab-subtitle {
+      color: #DDE7FF;
+    }
+    .fade-in-section {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.55s ease-out, transform 0.55s ease-out;
+    }
+    .fade-in-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="antialiased text-slate-800">
+
+  <!-- Top Announcement Banner -->
+  <aside aria-label="Proposal quick link" class="bg-bc-navy text-white text-xs py-2.5 px-4 sticky top-0 z-50 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex h-2 w-2 rounded-full bg-bc-sky"></span>
+        <span class="text-slate-300">Operational Proposal for <strong class="text-white font-semibold">Fusion</strong></span>
+        <span class="hidden md:inline text-slate-400">• Demonstration Held Monday, 7th December 2026</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="#commercials" class="inline-flex items-center gap-1.5 bg-bc-blue hover:bg-bc-sky text-white px-3 py-1 rounded-full text-xs font-medium transition duration-200">
+          <span>December EOFY Offer (£310/mo + 3 Mos Free)</span>
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-9 z-40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <img src="https://cdn.prod.website-files.com/652cf498161daabd6b40ba1b/67ab22b71528288604bc325e_BigChange-Horz_RGB_EnergyBlue.svg" alt="BigChange" class="h-11 md:h-12 w-auto">
+        <span class="h-7 w-px bg-slate-200 hidden sm:block"></span>
+        <span class="text-xs font-semibold tracking-wider text-slate-500 uppercase hidden sm:block">Fusion Proposal</span>
+      </div>
+      <div class="flex items-center gap-4">
+        <a href="#challenges" class="text-xs md:text-sm font-medium text-slate-600 hover:text-bc-blue transition hidden lg:block">Challenges &amp; Value</a>
+        <a href="#features-demonstrated" class="text-xs md:text-sm font-medium text-slate-600 hover:text-bc-blue transition hidden md:block">Walkthrough</a>
+        <a href="#onboarding-support" class="text-xs md:text-sm font-medium text-slate-600 hover:text-bc-blue transition hidden md:block">Onboarding &amp; Support</a>
+        <a href="#commercials" class="text-xs md:text-sm font-medium text-slate-600 hover:text-bc-blue transition hidden md:block">Pricing</a>
+        <a href="#next-steps" class="bg-bc-navy hover:bg-bc-blue text-white text-xs md:text-sm font-semibold px-4 py-2 rounded-lg transition duration-200">
+          Follow-Up Call: Tue 8th Dec (From 3:00 PM)
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="bg-white border-b border-slate-200 py-12 md:py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-bc-lightSky border border-bc-sky/30 text-bc-blue text-xs font-semibold uppercase tracking-wider mb-4">
+            Demonstration Recap &amp; Commercial Proposal • Fusion
+          </div>
+          <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold text-bc-navy tracking-tight leading-snug">
+            Replace Paper, WhatsApp &amp; Spreadsheets with <span class="text-bc-blue">One Connected Platform for Fusion</span>
+          </h1>
+          <p class="mt-4 text-base text-slate-600 leading-relaxed max-w-3xl">
+            Thank you Aaron and Barry for walking through your transition from single-site static contracts to multi-site facilities maintenance across London and the Home Counties. Built for your new office launch on 1st January—combining contract job prefixes, PPMs, white-labelled client portals, live video proof, and two-way Xero integration in one place.
+          </p>
+        </div>
+
+        <!-- 3-Pillar Executive Impact Strip -->
+        <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="bg-bc-navy text-white rounded-2xl p-5 shadow-md flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-bc-blue flex items-center justify-center text-white flex-shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+            </div>
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-bc-sky">Turnkey Help Desk Control</span>
+              <h2 class="text-base font-bold text-white mt-0.5">Contract Prefixes, SLAs &amp; PPMs</h2>
+              <p class="text-xs text-slate-300 mt-1 leading-relaxed">Auto-prefix jobs by sector (S-, C-, J-), manage 2hr–48hr SLAs, and schedule recurring PPMs across multi-site contracts.</p>
+            </div>
+          </div>
+
+          <div class="bg-bc-navy text-white rounded-2xl p-5 shadow-md flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-bc-blue flex items-center justify-center text-white flex-shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+            </div>
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-bc-sky">Client-Ready Professionalism</span>
+              <h2 class="text-base font-bold text-white mt-0.5">White-Label Portal &amp; Live Video Proof</h2>
+              <p class="text-xs text-slate-300 mt-1 leading-relaxed">Give new contract clients a branded booking portal plus instant live video, overtime tracking &amp; GPS-stamped job reports.</p>
+            </div>
+          </div>
+
+          <div class="bg-bc-navy text-white rounded-2xl p-5 shadow-md flex items-start gap-4">
+            <div class="w-10 h-10 rounded-xl bg-bc-blue flex items-center justify-center text-white flex-shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
+            </div>
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-bc-sky">Scale at Your Pace</span>
+              <h2 class="text-base font-bold text-white mt-0.5">Start with 3 Users &bull; Rate-Locked Growth</h2>
+              <p class="text-xs text-slate-300 mt-1 leading-relaxed">Launch in January with 2 engineers &amp; 1 office user—and lock £59/user/mo for every future engineer, subbie &amp; office hire.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Compact Scope & Commercial Bar -->
+        <div class="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Starter Rollout</span>
+            <span class="text-sm font-bold text-bc-navy block mt-0.5">3 Users (2 Eng + 1 Office)</span>
+            <span class="text-[11px] text-slate-500 block">Scaling to 5 Engineers + 2 Office</span>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">December User Rate</span>
+            <div class="flex items-baseline gap-1.5 mt-0.5">
+              <span class="text-sm font-bold text-bc-blue">£59 / user / mo</span>
+              <span class="text-[11px] text-slate-400 line-through">£99.94</span>
+            </div>
+            <span class="text-[11px] text-slate-500 block">Or £69/mo with rugged tablet + SIM</span>
+          </div>
+          <div class="bg-slate-50 border border-slate-200 rounded-xl p-3.5">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Free Inclusions</span>
+            <span class="text-sm font-bold text-bc-navy block mt-0.5">Xero + GPS Tracking</span>
+            <span class="text-[11px] text-slate-500 block">Save £125/mo Xero + free tracker install</span>
+          </div>
+          <div class="bg-bc-lightSky border border-bc-sky/30 rounded-xl p-3.5">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-bc-blue block">December Incentive</span>
+            <span class="text-sm font-bold text-bc-navy block mt-0.5">£310/mo + 3 Mos Free</span>
+            <span class="text-[11px] text-bc-blue block">Christmas setup • Pay £0 until April 2027</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who Was in the Room + Operational Snapshot -->
+    <section class="py-12 bg-slate-50 border-b border-slate-200 fade-in-section">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-6 gap-2">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-bc-blue">Collaboration &amp; Operational Baseline</span>
+            <h2 class="text-2xl font-bold text-bc-navy tracking-tight mt-0.5">Who Was in the Room &amp; Business Snapshot</h2>
+          </div>
+          <span class="text-xs text-slate-500">Live Demonstration • Monday, 7th December 2026</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+          <!-- Attendees (5 cols) -->
+          <div class="lg:col-span-5 grid grid-cols-1 gap-4">
+            <!-- Matthew Fryer -->
+            <div class="bg-white border border-slate-200 rounded-xl p-4 custom-shadow">
+              <div class="flex items-center gap-3.5">
+                <img src="https://media.licdn.com/dms/image/v2/D4E03AQEFRnvZcLSYQw/profile-displayphoto-scale_400_400/B4EZhax7dVGYAk-/0/1753869695926?e=1797465600&v=beta&t=Y2HpLLN_C_U0hX5B9EhEoSDl50IxJRm3ncqJ9-134wg" alt="Matthew Fryer" class="w-12 h-12 rounded-full object-cover border-2 border-bc-blue flex-shrink-0">
+                <div>
+                  <span class="text-[10px] font-semibold bg-bc-lightSky text-bc-blue px-2 py-0.5 rounded">BigChange</span>
+                  <h3 class="text-sm font-bold text-bc-navy mt-0.5">Matthew Fryer</h3>
+                  <p class="text-xs text-slate-500">Account Executive</p>
+                </div>
+              </div>
+              <p class="text-xs text-slate-600 mt-3 pt-2.5 border-t border-slate-100">
+                Walked through back-office help desk, contract prefixes, white-labelled client portal, mobile video uploads, Xero integration, and December EOFY pricing.
+              </p>
+            </div>
+
+            <!-- Aaron & Barry -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="bg-white border border-slate-200 rounded-xl p-4 custom-shadow">
+                <div class="flex items-center gap-3">
+                  <div class="w-11 h-11 rounded-full bg-bc-navy text-white flex items-center justify-center font-bold text-sm flex-shrink-0">A</div>
+                  <div>
+                    <span class="text-[10px] font-semibold bg-slate-100 text-bc-navy px-2 py-0.5 rounded">Fusion</span>
+                    <h3 class="text-sm font-bold text-bc-navy mt-0.5">Aaron</h3>
+                    <p class="text-xs text-slate-500">Director</p>
+                  </div>
+                </div>
+                <p class="text-xs text-slate-600 mt-3 pt-2.5 border-t border-slate-100">
+                  Leading commercial scale-up, new office launch, client portals &amp; help desk setup.
+                </p>
+              </div>
+
+              <div class="bg-white border border-slate-200 rounded-xl p-4 custom-shadow">
+                <div class="flex items-center gap-3">
+                  <div class="w-11 h-11 rounded-full bg-bc-blue text-white flex items-center justify-center font-bold text-sm flex-shrink-0">B</div>
+                  <div>
+                    <span class="text-[10px] font-semibold bg-slate-100 text-bc-navy px-2 py-0.5 rounded">Fusion</span>
+                    <h3 class="text-sm font-bold text-bc-navy mt-0.5">Barry</h3>
+                    <p class="text-xs text-slate-500">Director &amp; Senior Engineer</p>
+                  </div>
+                </div>
+                <p class="text-xs text-slate-600 mt-3 pt-2.5 border-t border-slate-100">
+                  Reviewed engineer mobile workflows, live video proof, safety checks &amp; job histories.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Operational Snapshot (7 cols) -->
+          <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <div class="bg-bc-navy text-white p-4 rounded-xl flex flex-col justify-between">
+              <span class="text-[10px] uppercase font-bold text-bc-sky">Territory &amp; Sector</span>
+              <div>
+                <span class="text-sm font-bold text-white block">London &amp; Home Counties</span>
+                <span class="text-[11px] text-slate-300 block mt-0.5">Total facilities &amp; multi-trade maintenance</span>
+              </div>
+            </div>
+
+            <div class="bg-bc-navy text-white p-4 rounded-xl flex flex-col justify-between">
+              <span class="text-[10px] uppercase font-bold text-bc-sky">Sister Company Referral</span>
+              <div>
+                <span class="text-sm font-bold text-white block">Elmstone Fire</span>
+                <span class="text-[11px] text-slate-300 block mt-0.5">Referred by Callum • Proven BigChange user</span>
+              </div>
+            </div>
+
+            <div class="bg-bc-navy text-white p-4 rounded-xl flex flex-col justify-between">
+              <span class="text-[10px] uppercase font-bold text-bc-sky">Workforce &amp; Subbies</span>
+              <div>
+                <span class="text-sm font-bold text-white block">5 Engineers + Subbies</span>
+                <span class="text-[11px] text-slate-300 block mt-0.5">Starting with 3 users (2 eng + 1 office)</span>
+              </div>
+            </div>
+
+            <div class="bg-bc-navy text-white p-4 rounded-xl flex flex-col justify-between">
+              <span class="text-[10px] uppercase font-bold text-bc-sky">Current Processes</span>
+              <div>
+                <span class="text-sm font-bold text-white block">Paper, WhatsApp &amp; Xero</span>
+                <span class="text-[11px] text-slate-300 block mt-0.5">Spreadsheets in office; no vehicle trackers fitted</span>
+              </div>
+            </div>
+
+            <div class="bg-bc-navy text-white p-4 rounded-xl flex flex-col justify-between">
+              <span class="text-[10px] uppercase font-bold text-bc-sky">Workload &amp; Volume</span>
+              <div>
+                <span class="text-sm font-bold text-white block">50/50 Reactive &amp; PPM</span>
+                <span class="text-[11px] text-slate-300 block mt-0.5">~4–5 jobs/day/eng • 90% quoted works</span>
+              </div>
+            </div>
+
+            <div class="bg-bc-navy text-white p-4 rounded-xl flex flex-col justify-between">
+              <span class="text-[10px] uppercase font-bold text-bc-sky">Target Go-Live</span>
+              <div>
+                <span class="text-sm font-bold text-bc-sky block">1st January 2027</span>
+                <span class="text-[11px] text-slate-300 block mt-0.5">Christmas setup • First payment April 2027</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Challenges & Solutions -->
+    <section class="py-14 bg-white border-b border-slate-200 fade-in-section" id="challenges">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-8">
+          <span class="text-xs font-bold uppercase tracking-wider text-bc-blue">Before vs. After</span>
+          <h2 class="text-2xl md:text-3xl font-bold text-bc-navy tracking-tight mt-1">Your Current Challenges &amp; How BigChange Solves Them</h2>
+          <p class="text-sm text-slate-600 mt-1">Moving from paper job sheets, WhatsApp, and static single-site workflows to a scalable multi-site help desk.</p>
+        </div>
+
+        <div class="space-y-5">
+          <!-- Card 1: Paper Job/Time Sheets, WhatsApp & Spreadsheets -->
+          <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden custom-shadow">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+              <div class="lg:col-span-5 bg-slate-50/90 p-6 border-b lg:border-b-0 lg:border-r border-slate-200 border-l-4 border-l-amber-600 flex flex-col justify-between">
+                <div>
+                  <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100/80 border border-amber-200/80 px-2.5 py-0.5 rounded-full">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>
+                    Current Bottleneck
+                  </span>
+                  <h3 class="text-base font-bold text-bc-navy mt-2.5">Outgrowing Paper Sheets, WhatsApp &amp; Spreadsheets</h3>
+                  <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                    Paper job sheets worked when engineers were based on one static customer site, but scaling across multiple mobile contracts across London &amp; the Home Counties makes WhatsApp, office spreadsheets, and paper overtime sheets unsustainable.
+                  </p>
+                </div>
+                <blockquote class="mt-4 bg-white border border-slate-200/90 border-l-2 border-l-amber-500 rounded-lg p-3 text-xs italic text-slate-600">
+                  "Before it was one customer based on site... now we're scaling up across multiple contracts and need to track out-of-hours and overtime properly."
+                </blockquote>
+              </div>
+
+              <div class="lg:col-span-7 p-6 bg-white flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-bc-blue">BigChange Solution</span>
+                    <span class="text-xs font-bold text-white bg-bc-navy px-3 py-1 rounded-full">
+                      Outcome: Live Multi-Site Command
+                    </span>
+                  </div>
+                  <h4 class="text-base font-bold text-bc-navy mb-3">Cloud Help Desk, Overtime Time Sheets &amp; Live Video Proof</h4>
+                  <ul class="space-y-2.5 text-sm text-slate-700">
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-5 h-5 rounded-full bg-bc-blue text-white font-bold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">&#10003;</span>
+                      <span><strong>One-Screen Engineer App (Employed &amp; Subbies):</strong> Simple, clutter-free interface with offline mode, speech-to-text, and instant live video uploads for persistent leaks.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-5 h-5 rounded-full bg-bc-blue text-white font-bold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">&#10003;</span>
+                      <span><strong>GPS-Reconciled Overtime &amp; Out-of-Hours Time Sheets:</strong> Engineers clock in/out on the app with special weekend/out-of-hours rates, reconciled against complimentary vehicle tracking.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-5 h-5 rounded-full bg-bc-blue text-white font-bold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">&#10003;</span>
+                      <span><strong>2027 Fleet Compliance Ready:</strong> Enforced 7-day vehicle safety checks with photo damage markup and automated MOT/service reminders.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: Contract Prefixes, SLAs & Turnkey PPMs -->
+          <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden custom-shadow">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+              <div class="lg:col-span-5 bg-slate-50/90 p-6 border-b lg:border-b-0 lg:border-r border-slate-200 border-l-4 border-l-amber-600 flex flex-col justify-between">
+                <div>
+                  <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100/80 border border-amber-200/80 px-2.5 py-0.5 rounded-full">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>
+                    Current Bottleneck
+                  </span>
+                  <h3 class="text-base font-bold text-bc-navy mt-2.5">Managing Turnkey PPM Schedules, SLAs &amp; Contract Prefixes</h3>
+                  <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                    Taking on turnkey contracts across schools, councils, and commercial sites requires strict 2hr–48hr SLAs, multi-trade skill matching, and distinct job prefixes per contract.
+                  </p>
+                </div>
+                <blockquote class="mt-4 bg-white border border-slate-200/90 border-l-2 border-l-amber-500 rounded-lg p-3 text-xs italic text-slate-600">
+                  "For schools it might start with S, council might start with C... we've got to create all the PPMs and be the help desk as well."
+                </blockquote>
+              </div>
+
+              <div class="lg:col-span-7 p-6 bg-white flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-bc-blue">BigChange Solution</span>
+                    <span class="text-xs font-bold text-white bg-bc-navy px-3 py-1 rounded-full">
+                      Outcome: Zero Missed SLAs or PPMs
+                    </span>
+                  </div>
+                  <h4 class="text-base font-bold text-bc-navy mb-3">Custom Reference Prefixes, Recurring PPMs &amp; Smart Dispatch</h4>
+                  <ul class="space-y-2.5 text-sm text-slate-700">
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-5 h-5 rounded-full bg-bc-blue text-white font-bold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">&#10003;</span>
+                      <span><strong>Custom Contract Numbering:</strong> Configure automated sequential job prefixes per contract or sector (e.g. S- for Schools, C- for Council) for instant search and reporting.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-5 h-5 rounded-full bg-bc-blue text-white font-bold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">&#10003;</span>
+                      <span><strong>Automated PPM Generation &amp; SLAs:</strong> Build recurring maintenance schedules across parent-child sites and enforce P1/P2/P3 timers (2hr, 4hr, 24hr, 48hr).</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-5 h-5 rounded-full bg-bc-blue text-white font-bold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">&#10003;</span>
+                      <span><strong>Skill-Matched Scheduling Assistant:</strong> Filters Gas Safe, electrical, and multi-trade engineers by certification, proximity, and true vehicle + labour cost.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Client Portal & Proactive Traffic Alerts -->
+          <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden custom-shadow">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+              <div class="lg:col-span-5 bg-slate-50/90 p-6 border-b lg:border-b-0 lg:border-r border-slate-200 border-l-4 border-l-amber-600 flex flex-col justify-between">
+                <div>
+                  <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100/80 border border-amber-200/80 px-2.5 py-0.5 rounded-full">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>
+                    Current Bottleneck
+                  </span>
+                  <h3 class="text-base font-bold text-bc-navy mt-2.5">Delivering Client Portal Visibility &amp; London ETA Updates</h3>
+                  <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                    New contract clients expect a portal to log jobs and view completed reports, while M25 and London traffic delays trigger constant "where is the engineer?" calls.
+                  </p>
+                </div>
+                <blockquote class="mt-4 bg-white border border-slate-200/90 border-l-2 border-l-amber-500 rounded-lg p-3 text-xs italic text-slate-600">
+                  "Looking at the client-side portal—that's quite an important piece in terms of what our clients expect when we're carrying out these new contracts."
+                </blockquote>
+              </div>
+
+              <div class="lg:col-span-7 p-6 bg-white flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-bc-blue">BigChange Solution</span>
+                    <span class="text-xs font-bold text-white bg-bc-navy px-3 py-1 rounded-full">
+                      Outcome: Contract-Winning Client Service
+                    </span>
+                  </div>
+                  <h4 class="text-base font-bold text-bc-navy mb-3">White-Label Client Portal &amp; Automated Traffic ETA Alerts</h4>
+                  <ul class="space-y-2.5 text-sm text-slate-700">
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-5 h-5 rounded-full bg-bc-blue text-white font-bold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">&#10003;</span>
+                      <span><strong>Branded Self-Service Portal (Included):</strong> Clients log reactive jobs with photos, view upcoming visits, and download completed job cards and invoices.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-5 h-5 rounded-full bg-bc-blue text-white font-bold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">&#10003;</span>
+                      <span><strong>Automated En-Route &amp; M25 Delay Alerts:</strong> Sends branded SMS/email arrival ETAs using live Google traffic—without exposing live maps unless you choose to.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-5 h-5 rounded-full bg-bc-blue text-white font-bold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">&#10003;</span>
+                      <span><strong>Optional Office Review Before Publishing:</strong> Proofread engineer job cards in seconds before releasing them to the client portal or email.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4: 90% Quoted Works, Client Rate Cards & Xero -->
+          <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden custom-shadow">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+              <div class="lg:col-span-5 bg-slate-50/90 p-6 border-b lg:border-b-0 lg:border-r border-slate-200 border-l-4 border-l-amber-600 flex flex-col justify-between">
+                <div>
+                  <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-amber-800 bg-amber-100/80 border border-amber-200/80 px-2.5 py-0.5 rounded-full">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>
+                    Current Bottleneck
+                  </span>
+                  <h3 class="text-base font-bold text-bc-navy mt-2.5">High-Volume Quoting (90% of Jobs), Client Rates &amp; Xero</h3>
+                  <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+                    With 90% of work—including reactive call-outs—quoted across client-specific rates and schedule-of-rate spreadsheets, converting quotes into jobs and Xero invoices takes double handling.
+                  </p>
+                </div>
+                <blockquote class="mt-4 bg-white border border-slate-200/90 border-l-2 border-l-amber-500 rounded-lg p-3 text-xs italic text-slate-600">
+                  "90% quoted—all the reactives are quoted as well. We want to include different rates for different clients."
+                </blockquote>
+              </div>
+
+              <div class="lg:col-span-7 p-6 bg-white flex flex-col justify-between">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-bc-blue">BigChange Solution</span>
+                    <span class="text-xs font-bold text-white bg-bc-navy px-3 py-1 rounded-full">
+                      Outcome: Faster Quote-to-Cash
+                    </span>
+                  </div>
+                  <h4 class="text-base font-bold text-bc-navy mb-3">Client Rate Cards, Branded Upsell Quotes &amp; Free Xero Sync</h4>
+                  <ul class="space-y-2.5 text-sm text-slate-700">
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-5 h-5 rounded-full bg-bc-blue text-white font-bold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">&#10003;</span>
+                      <span><strong>Multi-Tier Client Rate Cards:</strong> Set fixed prices, first-hour/subsequent-hour rates, rounding rules, and mileage rates per contract automatically.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-5 h-5 rounded-full bg-bc-blue text-white font-bold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">&#10003;</span>
+                      <span><strong>Branded Quotes with Online E-Sign &amp; 1-Click Job Conversion:</strong> Showcase your full multi-trade services (just like Elmstone Fire &amp; MEMS), capture PO numbers online, and convert accepted quotes into scheduled jobs in 1 click.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                      <span class="w-5 h-5 rounded-full bg-bc-blue text-white font-bold flex items-center justify-center flex-shrink-0 text-xs mt-0.5">&#10003;</span>
+                      <span><strong>Two-Way Xero Integration Included Free:</strong> Usually £125/month—included at £0 for the full 36-month term to sync invoices and payments cleanly with Xero.</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- What We Showed You Today (Interactive Vertical Navigation Card) -->
+    <section class="py-14 bg-slate-50 border-b border-slate-200 fade-in-section" id="features-demonstrated">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-bc-blue">System Walkthrough</span>
+          <h2 class="text-2xl md:text-3xl font-bold text-bc-navy tracking-tight mt-1">What We Showed You Today</h2>
+          <p class="text-sm text-slate-600 mt-1">Select each module on the left to review the workflows demonstrated during today's session.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 custom-shadow overflow-hidden">
+          <div class="grid grid-cols-1 lg:grid-cols-12 min-h-[460px]">
+
+            <!-- Left Navigation Flush (Dark Navy Panel) -->
+            <div class="lg:col-span-4 border-b lg:border-b-0 lg:border-r border-bc-navyLight bg-bc-navy p-3 flex flex-col space-y-1">
+              <div class="px-3 py-1.5 text-[10px] font-bold uppercase tracking-wider text-bc-sky">
+                Demonstrated Modules
+              </div>
+
+              <button onclick="switchTab(0)" class="nav-tab active w-full text-left p-3 rounded-xl border border-transparent transition-all flex items-center gap-3">
+                <div class="w-2 h-2 rounded-full bg-white flex-shrink-0"></div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-xs font-bold text-white truncate">1. Director Dashboard, Map &amp; GPS Tracking</div>
+                  <div class="tab-subtitle text-[11px] text-slate-300 truncate">First-time fix KPIs, nearby vans &amp; street view</div>
+                </div>
+              </button>
+
+              <button onclick="switchTab(1)" class="nav-tab w-full text-left p-3 rounded-xl border border-transparent hover:bg-white/10 text-slate-200 transition-all flex items-center gap-3">
+                <div class="w-2 h-2 rounded-full bg-bc-sky/60 flex-shrink-0"></div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-xs font-bold text-white truncate">2. Parent-Child CRM &amp; Contract Prefixes</div>
+                  <div class="tab-subtitle text-[11px] text-slate-300 truncate">Multi-site accounts, what3words &amp; custom job IDs</div>
+                </div>
+              </button>
+
+              <button onclick="switchTab(2)" class="nav-tab w-full text-left p-3 rounded-xl border border-transparent hover:bg-white/10 text-slate-200 transition-all flex items-center gap-3">
+                <div class="w-2 h-2 rounded-full bg-bc-sky/60 flex-shrink-0"></div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-xs font-bold text-white truncate">3. White-Label Client Booking Portal</div>
+                  <div class="tab-subtitle text-[11px] text-slate-300 truncate">Job requests, live audit trail, reports &amp; invoices</div>
+                </div>
+              </button>
+
+              <button onclick="switchTab(3)" class="nav-tab w-full text-left p-3 rounded-xl border border-transparent hover:bg-white/10 text-slate-200 transition-all flex items-center gap-3">
+                <div class="w-2 h-2 rounded-full bg-bc-sky/60 flex-shrink-0"></div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-xs font-bold text-white truncate">4. Client Rate Cards, Quotes &amp; Xero Sync</div>
+                  <div class="tab-subtitle text-[11px] text-slate-300 truncate">Word quote templates, e-sign POs &amp; 1-click jobs</div>
+                </div>
+              </button>
+
+              <button onclick="switchTab(4)" class="nav-tab w-full text-left p-3 rounded-xl border border-transparent hover:bg-white/10 text-slate-200 transition-all flex items-center gap-3">
+                <div class="w-2 h-2 rounded-full bg-bc-sky/60 flex-shrink-0"></div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-xs font-bold text-white truncate">5. Help Desk Schedule, SLAs &amp; Route Optimizer</div>
+                  <div class="tab-subtitle text-[11px] text-slate-300 truncate">2hr–48hr SLAs, skill matching &amp; mileage savings</div>
+                </div>
+              </button>
+
+              <button onclick="switchTab(5)" class="nav-tab w-full text-left p-3 rounded-xl border border-transparent hover:bg-white/10 text-slate-200 transition-all flex items-center gap-3">
+                <div class="w-2 h-2 rounded-full bg-bc-sky/60 flex-shrink-0"></div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-xs font-bold text-white truncate">6. Mobile Engineer App &amp; Live Video Upload</div>
+                  <div class="tab-subtitle text-[11px] text-slate-300 truncate">100% offline, instant leak videos &amp; speech-to-text</div>
+                </div>
+              </button>
+
+              <button onclick="switchTab(6)" class="nav-tab w-full text-left p-3 rounded-xl border border-transparent hover:bg-white/10 text-slate-200 transition-all flex items-center gap-3">
+                <div class="w-2 h-2 rounded-full bg-bc-sky/60 flex-shrink-0"></div>
+                <div class="flex-1 min-w-0">
+                  <div class="text-xs font-bold text-white truncate">7. Fleet Compliance, Overtime &amp; ETA Alerts</div>
+                  <div class="tab-subtitle text-[11px] text-slate-300 truncate">7-day van checks, Gas Safe expiries &amp; traffic SMS</div>
+                </div>
+              </button>
+            </div>
+
+            <!-- Right Content Flush -->
+            <div class="lg:col-span-8 p-6 sm:p-8 flex flex-col justify-between bg-white">
+              <div id="tab-content">
+                <!-- Tab 0 -->
+                <div class="tab-pane block space-y-4">
+                  <div class="border-b border-slate-200 pb-3">
+                    <span class="text-[10px] font-bold uppercase text-bc-blue">Management Visibility</span>
+                    <h3 class="text-lg font-bold text-bc-navy">Director Dashboard, Live Map &amp; Free GPS Tracking</h3>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                      <strong class="text-bc-navy block mb-2">What Was Demonstrated:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Real-time dashboard tracking completed jobs, late starts &amp; first-time fix rates.</li>
+                        <li>Interactive UK map showing live vehicles, unscheduled jobs &amp; "Nearest Vehicle".</li>
+                        <li>Full breadcrumb journey replays, speeding/idling logs &amp; Google Street View.</li>
+                      </ul>
+                    </div>
+                    <div class="bg-bc-lightSky p-4 rounded-xl border border-bc-sky/30">
+                      <strong class="text-bc-navy block mb-2">Value to Fusion:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Gives Aaron &amp; Barry instant visibility across London &amp; the Home Counties.</li>
+                        <li>Hardwired GPS trackers &amp; installation included free in your user licence.</li>
+                        <li>Dispatches the closest available engineer to urgent call-outs in seconds.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tab 1 -->
+                <div class="tab-pane hidden space-y-4">
+                  <div class="border-b border-slate-200 pb-3">
+                    <span class="text-[10px] font-bold uppercase text-bc-blue">Contract &amp; Site Structure</span>
+                    <h3 class="text-lg font-bold text-bc-navy">Parent-Child CRM &amp; Custom Contract Job Prefixes</h3>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                      <strong class="text-bc-navy block mb-2">What Was Demonstrated:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Parent-child billing accounts (e.g. managing agent/council &rarr; individual sites).</li>
+                        <li>Custom sequential numbering prefixes per contract (e.g. S-, C-, J-).</li>
+                        <li>Access hours, gate/parking alerts &amp; exact building geofencing with what3words.</li>
+                      </ul>
+                    </div>
+                    <div class="bg-bc-lightSky p-4 rounded-xl border border-bc-sky/30">
+                      <strong class="text-bc-navy block mb-2">Value to Fusion:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Separates school, council, and commercial contracts cleanly for instant tracking.</li>
+                        <li>Prevents booking visits outside restricted site access hours.</li>
+                        <li>Centralizes internal @mention notes, attachments, and full site job history.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tab 2 -->
+                <div class="tab-pane hidden space-y-4">
+                  <div class="border-b border-slate-200 pb-3">
+                    <span class="text-[10px] font-bold uppercase text-bc-blue">Client Experience</span>
+                    <h3 class="text-lg font-bold text-bc-navy">White-Label Client Booking &amp; Reporting Portal</h3>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                      <strong class="text-bc-navy block mb-2">What Was Demonstrated:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Branded client login displaying live job progress, past visits &amp; upcoming PPMs.</li>
+                        <li>Self-service booking form with mandatory fields &amp; photo uploads.</li>
+                        <li>Instant download of branded PDF job reports and invoices from the portal.</li>
+                      </ul>
+                    </div>
+                    <div class="bg-bc-lightSky p-4 rounded-xl border border-bc-sky/30">
+                      <strong class="text-bc-navy block mb-2">Value to Fusion:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Meets the exact portal expectations of your newly won contracts at £0 extra fee.</li>
+                        <li>Captures all mandatory job details upfront so your help desk isn't chasing callers.</li>
+                        <li>Lets you proofread job sheets before releasing them or automate instant delivery.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tab 3 -->
+                <div class="tab-pane hidden space-y-4">
+                  <div class="border-b border-slate-200 pb-3">
+                    <span class="text-[10px] font-bold uppercase text-bc-blue">Commercials &amp; Accounting</span>
+                    <h3 class="text-lg font-bold text-bc-navy">Client Rate Cards, Branded Quotes &amp; Free Xero Sync</h3>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                      <strong class="text-bc-navy block mb-2">What Was Demonstrated:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Multiple rate cards per client (fixed call-out, hourly tiers, rounding &amp; mileage).</li>
+                        <li>Bespoke quotes, predefined part sets, and branded Word templates with upsell pages.</li>
+                        <li>Online quote acceptance with mandatory PO capture &amp; 1-click job creation.</li>
+                      </ul>
+                    </div>
+                    <div class="bg-bc-lightSky p-4 rounded-xl border border-bc-sky/30">
+                      <strong class="text-bc-navy block mb-2">Value to Fusion:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Built for your 90%-quoted workflow—turning quotes into jobs and invoices seamlessly.</li>
+                        <li>Cross-sells all Fusion services on every quote (like Elmstone Fire &amp; MEMS).</li>
+                        <li>Two-way Xero integration included free for 36 months (saving £125/mo).</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tab 4 -->
+                <div class="tab-pane hidden space-y-4">
+                  <div class="border-b border-slate-200 pb-3">
+                    <span class="text-[10px] font-bold uppercase text-bc-blue">Turnkey Help Desk</span>
+                    <h3 class="text-lg font-bold text-bc-navy">Multi-View Schedule, SLAs, PPMs &amp; Route Optimization</h3>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                      <strong class="text-bc-navy block mb-2">What Was Demonstrated:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Daily swimlanes with color statuses, drive-time chevrons &amp; saved Favourite Views.</li>
+                        <li>Scheduling Assistant matching Gas Safe/trade skills, 2hr–48hr SLAs &amp; job cost.</li>
+                        <li>Multi-stop route optimizer cutting a 5-job route from 80 to 49 miles (£85 saved).</li>
+                      </ul>
+                    </div>
+                    <div class="bg-bc-lightSky p-4 rounded-xl border border-bc-sky/30">
+                      <strong class="text-bc-navy block mb-2">Value to Fusion:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Equips your upcoming help desk team to dispatch reactive and PPM work effortlessly.</li>
+                        <li>Flags jobs with "Parts Needed" or "Ready to Invoice" in one-click list views.</li>
+                        <li>Drastically cuts London &amp; Home Counties travel time and fuel spend.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tab 5 -->
+                <div class="tab-pane hidden space-y-4">
+                  <div class="border-b border-slate-200 pb-3">
+                    <span class="text-[10px] font-bold uppercase text-bc-blue">Field Engineering</span>
+                    <h3 class="text-lg font-bold text-bc-navy">Simple Offline Mobile App &amp; Live Video Uploads</h3>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                      <strong class="text-bc-navy block mb-2">What Was Demonstrated:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Single-screen app working 100% offline in basements and plant rooms.</li>
+                        <li>Live video upload &amp; voice-narrated clips syncing straight to the office job card.</li>
+                        <li>Enforced RAMS sign-off, GPS-stamped before/after photos &amp; speech-to-text.</li>
+                      </ul>
+                    </div>
+                    <div class="bg-bc-lightSky p-4 rounded-xl border border-bc-sky/30">
+                      <strong class="text-bc-navy block mb-2">Value to Fusion:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Lets engineers film persistent leaks and complex faults that photos miss.</li>
+                        <li>Eliminates multi-screen app frustration so engineers log full job info every time.</li>
+                        <li>Gives engineers full on-site history of recurring issues and past worksheets.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Tab 6 -->
+                <div class="tab-pane hidden space-y-4">
+                  <div class="border-b border-slate-200 pb-3">
+                    <span class="text-[10px] font-bold uppercase text-bc-blue">Compliance, Overtime &amp; Comms</span>
+                    <h3 class="text-lg font-bold text-bc-navy">2027 Vehicle Checks, Overtime Time Sheets &amp; ETA Alerts</h3>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                      <strong class="text-bc-navy block mb-2">What Was Demonstrated:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Mandatory 7-day vehicle walkaround checks with photo damage markup.</li>
+                        <li>Digital clock-in/out time sheets capturing overtime &amp; out-of-hours rates.</li>
+                        <li>Automated customer SMS/email arrival ETAs using live Google traffic data.</li>
+                      </ul>
+                    </div>
+                    <div class="bg-bc-lightSky p-4 rounded-xl border border-bc-sky/30">
+                      <strong class="text-bc-navy block mb-2">Value to Fusion:</strong>
+                      <ul class="text-slate-700 space-y-1.5 list-disc list-inside">
+                        <li>Delivers the formal vehicle check program you planned for 2027 from day one.</li>
+                        <li>Replaces paper time sheets with true GPS-verified overtime &amp; holiday tracking.</li>
+                        <li>Engineers call 24/7 UK support straight from the app instead of calling you.</li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Indicator -->
+              <div class="mt-6 pt-3 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
+                <span>Select a module on the left to inspect details</span>
+                <button onclick="nextTab()" class="font-semibold text-bc-blue hover:text-bc-navy transition inline-flex items-center gap-1">
+                  <span>Next Module</span>
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Onboarding & 24/7 UK Support Section -->
+    <section class="py-16 bg-white border-b border-slate-200 fade-in-section" id="onboarding-support">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-4">
+          <div class="max-w-3xl">
+            <span class="text-xs font-bold uppercase tracking-wider text-bc-blue">Confidence From Day One</span>
+            <h2 class="text-2xl md:text-3xl font-bold text-bc-navy tracking-tight mt-1">Consultant-Led Onboarding &amp; 24/7 UK Support</h2>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+              Your quote includes our <strong>Premium Implementation Package (£133/month, £0 upfront)</strong>—giving Aaron and Barry live login access within 24 hours, self-paced training over the Christmas break, and <strong>10 &times; 90-minute 1:1 sessions</strong> with a dedicated Leeds Implementation Consultant to configure your contract prefixes, client rate cards, PPMs, and portal ahead of your new office launch.
+            </p>
+          </div>
+          <div class="inline-flex items-center gap-2.5 bg-bc-navy text-white px-4 py-2.5 rounded-xl flex-shrink-0">
+            <span class="w-2.5 h-2.5 rounded-full bg-bc-sky"></span>
+            <span class="text-xs font-semibold">Login in 24 Hours &bull; 10 &times; 90-Min Consultant Sessions</span>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch mb-8">
+          <!-- Left: Premium Package Card (5 cols) -->
+          <div class="lg:col-span-5 bg-bc-navy text-white rounded-2xl p-7 border border-bc-blue shadow-lg flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="text-[11px] font-bold uppercase tracking-wider bg-white/10 text-bc-sky border border-white/15 px-3 py-1 rounded-full">
+                  Premium Package
+                </span>
+                <div class="text-right">
+                  <span class="text-2xl font-bold text-white">£133</span>
+                  <span class="text-xs text-slate-300">/ month</span>
+                </div>
+              </div>
+
+              <h3 class="text-xl font-bold text-white">Consultant-Led Implementation &amp; Setup</h3>
+              <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+                Designed so Aaron and Barry can master the system inside out first, then smoothly onboard new office, help desk, and field hires as you grow.
+              </p>
+
+              <div class="mt-6 space-y-3">
+                <div class="bg-bc-navyLight p-3.5 rounded-xl border border-white/10 flex items-start gap-3">
+                  <div class="w-7 h-7 rounded-lg bg-bc-blue text-white flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">&#10003;</div>
+                  <div class="text-xs">
+                    <strong class="text-white block text-[13px]">Dedicated Implementation Consultant (10 &times; 90 Mins)</strong>
+                    <span class="text-slate-300">Assigned Leeds specialist running 10 structured 90-minute 1:1 sessions tailored around your contracts, prefixes, and SLAs.</span>
+                  </div>
+                </div>
+
+                <div class="bg-bc-navyLight p-3.5 rounded-xl border border-white/10 flex items-start gap-3">
+                  <div class="w-7 h-7 rounded-lg bg-bc-blue text-white flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">&#10003;</div>
+                  <div class="text-xs">
+                    <strong class="text-white block text-[13px]">2 &times; Custom Templates Built For You</strong>
+                    <span class="text-slate-300">Bespoke branded job sheets, RAMS, and Word quote templates showcasing Fusion's full multi-trade services.</span>
+                  </div>
+                </div>
+
+                <div class="bg-bc-navyLight p-3.5 rounded-xl border border-white/10 flex items-start gap-3">
+                  <div class="w-7 h-7 rounded-lg bg-bc-blue text-white flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">&#10003;</div>
+                  <div class="text-xs">
+                    <strong class="text-white block text-[13px]">2 &times; Standard Data Imports</strong>
+                    <span class="text-slate-300">Bulk import of your client accounts, contract sites, and PPM asset schedules ready for day one.</span>
+                  </div>
+                </div>
+
+                <div class="bg-bc-navyLight p-3.5 rounded-xl border border-white/10 flex items-start gap-3">
+                  <div class="w-7 h-7 rounded-lg bg-bc-blue text-white flex items-center justify-center font-bold text-xs flex-shrink-0 mt-0.5">&#10003;</div>
+                  <div class="text-xs">
+                    <strong class="text-white block text-[13px]">BigChange University &amp; Daily 11 AM Workshops</strong>
+                    <span class="text-slate-300">Comprehensive interactive video courses with quizzes plus live daily drop-in workshops for your current team and new starters.</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-white/15 text-xs text-slate-300 flex items-center justify-between">
+              <span>£0 Upfront &bull; Valid 12 Months</span>
+              <span class="text-bc-sky font-semibold">100% UK-Based Team (Leeds)</span>
+            </div>
+          </div>
+
+          <!-- Right: 5-Milestone Visual Journey & Support (7 cols) -->
+          <div class="lg:col-span-7 bg-slate-50 border border-slate-200 rounded-2xl p-7 custom-shadow flex flex-col justify-between">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-bc-blue">Phased "Chicken &amp; Egg" Rollout</span>
+                <span class="text-xs font-bold text-bc-blue bg-white border border-bc-sky/30 px-3 py-1 rounded-full">
+                  3 Months Free = Zero Pressure
+                </span>
+              </div>
+              <h3 class="text-xl font-bold text-bc-navy">Your 5-Milestone Implementation Journey</h3>
+              <p class="text-xs text-slate-600 mt-1">
+                Start with 3 users in January (2 field engineers + 1 office user) so Aaron and Barry master the system first, then seamlessly onboard your new office/help desk hires and remaining engineers at the exact same £59 rate.
+              </p>
+
+              <!-- 5-Step Visual Stepper -->
+              <div class="mt-6 grid grid-cols-1 sm:grid-cols-5 gap-3">
+                <div class="bg-white border border-slate-200 rounded-xl p-3.5">
+                  <div class="w-7 h-7 rounded-lg bg-bc-navy text-white font-bold text-xs flex items-center justify-center mb-2">1</div>
+                  <div class="text-xs font-bold text-bc-navy">Scope</div>
+                  <p class="text-[11px] text-slate-600 mt-1 leading-snug">Map prefixes, SLAs, rate cards &amp; quick wins.</p>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-xl p-3.5">
+                  <div class="w-7 h-7 rounded-lg bg-bc-blue text-white font-bold text-xs flex items-center justify-center mb-2">2</div>
+                  <div class="text-xs font-bold text-bc-navy">Configure</div>
+                  <p class="text-[11px] text-slate-600 mt-1 leading-snug">Build worksheets, portal, PPMs &amp; Xero link.</p>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-xl p-3.5">
+                  <div class="w-7 h-7 rounded-lg bg-bc-blue text-white font-bold text-xs flex items-center justify-center mb-2">3</div>
+                  <div class="text-xs font-bold text-bc-navy">Train</div>
+                  <p class="text-[11px] text-slate-600 mt-1 leading-snug">1:1 sessions &amp; BigChange University courses.</p>
+                </div>
+
+                <div class="bg-white border border-slate-200 rounded-xl p-3.5">
+                  <div class="w-7 h-7 rounded-lg bg-bc-sky text-white font-bold text-xs flex items-center justify-center mb-2">4</div>
+                  <div class="text-xs font-bold text-bc-navy">Go-Live</div>
+                  <p class="text-[11px] text-slate-600 mt-1 leading-snug">Free GPS tracker install &amp; live Jan rollout.</p>
+                </div>
+
+                <div class="bg-bc-lightSky border border-bc-sky/40 rounded-xl p-3.5">
+                  <div class="w-7 h-7 rounded-lg bg-bc-navy text-white font-bold text-xs flex items-center justify-center mb-2">&#10003;</div>
+                  <div class="text-xs font-bold text-bc-navy">April Billing</div>
+                  <p class="text-[11px] text-slate-700 mt-1 leading-snug">3 months free (Jan–Mar); first payment April 2027.</p>
+                </div>
+              </div>
+
+              <!-- High-Support Reassurance Bar -->
+              <div class="mt-6 bg-white border border-slate-200 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-slate-600">
+                <span>&#10003; <strong class="text-bc-navy">Book 1:1 sessions directly inside BigChange</strong> at times that suit you</span>
+                <span>&#10003; <strong class="text-bc-navy">Daily 11:00 AM drop-in workshops</strong> with live Q&amp;A</span>
+                <span>&#10003; <strong class="text-bc-navy">BigChange University:</strong> comprehensive training courses for your current team and new starters</span>
+              </div>
+            </div>
+
+            <!-- 3-Pillar Ongoing Support Strip -->
+            <div class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs">
+              <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                <strong class="text-bc-navy block mb-1">24/7 Leeds UK Support</strong>
+                <p class="text-slate-600 leading-snug">Unlimited UK telephone &amp; digital support directly from Leeds.</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                <strong class="text-bc-navy block mb-1">In-App Engineer Help</strong>
+                <p class="text-slate-600 leading-snug">Engineers call BigChange support straight from their device.</p>
+              </div>
+              <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                <strong class="text-bc-navy block mb-1">Dedicated Account Mgr</strong>
+                <p class="text-slate-600 leading-snug">Ongoing reviews as you scale from 3 users to 7+ and beyond.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing & Commercials Section -->
+    <section class="py-14 bg-slate-50 border-b border-slate-200 fade-in-section" id="commercials">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-6">
+          <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase tracking-wider mb-2">
+            <svg class="w-3.5 h-3.5 text-emerald-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+            December End-of-Year Commercial Offer
+          </div>
+          <h2 class="text-2xl md:text-3xl font-bold text-bc-navy tracking-tight">Commercial Pricing &amp; Scalable Growth Offer</h2>
+          <p class="text-sm text-slate-600 mt-1">
+            Start with <strong>3 users in January 2027</strong> (2 field engineers + 1 back-office user) at our <strong>December End-of-Year rate of £59.00/user/month</strong> (discounted from £99.94 list)—or <strong>£69.00/month</strong> for field engineers including a rugged Samsung tablet + unlimited calls/texts/data SIM—with <strong>Xero integration (£125/mo value) included free</strong> and <strong>3 months completely free</strong>.
+          </p>
+        </div>
+
+        <!-- Prominent Commercial Incentive & Total Savings Banner -->
+        <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-5 mb-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 shadow-sm">
+          <div class="space-y-1.5 max-w-2xl">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-bold text-emerald-900 uppercase tracking-wide">Incentive Terms:</span>
+              <span class="text-xs font-semibold bg-emerald-200 text-emerald-900 px-2.5 py-0.5 rounded-full">December 2026 Sign-Off &bull; 36-Month Term + 3 Months Free</span>
+            </div>
+            <p class="text-xs sm:text-sm text-emerald-900 leading-relaxed">
+              Get immediate login access within 24 hours to train over Christmas, launch 1st January, and pay <strong>£0 until April 2027</strong>. Any future engineer, subcontractor, or office hire you add over the next 36 months is guaranteed at this same <strong>£59.00/user/month</strong> rate (and £10/mo tablet add-on if chosen).
+            </p>
+          </div>
+          <div class="bg-white border border-emerald-200 rounded-xl px-5 py-3 text-center flex-shrink-0 shadow-sm w-full md:w-auto">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">First-Year Total Savings</span>
+            <span id="fu-banner-yr1-save" class="text-xl font-extrabold text-emerald-600 block">£3,903.84 / yr</span>
+            <span id="fu-banner-term-save" class="text-[11px] font-medium text-slate-500 block">£9,851.52 saved over 36-month term</span>
+          </div>
+        </div>
+
+        <!-- Simple 2-Quote Selector: Quote 1 (Without Tablets) vs Quote 2 (With Tablets) -->
+        <div class="flex items-center justify-center mb-6">
+          <div class="bg-white p-1.5 rounded-xl inline-flex flex-wrap justify-center items-center gap-1 border border-slate-200 shadow-sm text-xs">
+            <button id="btn-hw-byod" onclick="setQuote('byod')" class="px-4 py-2 rounded-lg font-semibold transition bg-bc-navy text-white shadow-sm">
+              Quote 1: Without Tablets (£310.00 / month)
+            </button>
+            <button id="btn-hw-tablet" onclick="setQuote('tablet')" class="px-4 py-2 rounded-lg font-semibold transition text-slate-600 hover:text-bc-navy">
+              Quote 2: With 2 Rugged Tablets (£330.00 / month)
+            </button>
+          </div>
+        </div>
+
+        <!-- Pricing Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <!-- Card 1: Premium Implementation & Free Xero -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 custom-shadow flex flex-col justify-between">
+            <div>
+              <span class="text-[10px] font-bold uppercase text-bc-blue">Onboarding, Support &amp; Xero</span>
+              <h3 class="text-sm font-bold text-bc-navy mt-0.5">Premium Package + Xero</h3>
+              <div class="mt-3 flex items-baseline gap-1.5">
+                <span class="text-2xl font-extrabold text-bc-navy">£133.00</span>
+                <span class="text-xs text-slate-500">/ mo</span>
+                <span class="text-xs text-slate-400 line-through">£258.00</span>
+              </div>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-600">
+                <li>• <strong>£0 upfront</strong> setup cost</li>
+                <li>• 10 &times; 90-min 1:1 consultant sessions</li>
+                <li>• 2 &times; custom templates &amp; 2 &times; data imports</li>
+                <li>• <strong>Xero Integration: £0/mo</strong> (was £125/mo)</li>
+                <li>• White-label client portal &amp; 24/7 UK support</li>
+              </ul>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-100 text-xs">
+              <div class="flex justify-between font-bold text-bc-navy">
+                <span>Subtotal:</span>
+                <span>£133.00 / month</span>
+              </div>
+              <span class="text-[11px] font-semibold text-emerald-600 block mt-0.5">Saves £125.00/mo on Xero sync</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Field Engineers (2 Users) -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 custom-shadow flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] font-bold uppercase text-bc-blue">2 Field Engineers</span>
+                <span class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">Save £40.94/user</span>
+              </div>
+              <h3 class="text-sm font-bold text-bc-navy mt-0.5">Field Engineer Licences</h3>
+              <div class="mt-3 flex items-baseline gap-1.5">
+                <span id="fu-eng-rate" class="text-2xl font-extrabold text-emerald-600">£59.00</span>
+                <span class="text-xs text-slate-500">/ user / mo</span>
+                <span id="fu-eng-list" class="text-xs text-slate-400 line-through">£99.94</span>
+              </div>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-600">
+                <li id="fu-eng-calc">• <strong>2 &times; £59.00</strong> = <strong>£118.00 / mo</strong></li>
+                <li>• Offline mobile app &amp; live video upload</li>
+                <li>• Free GPS trackers &amp; installation included</li>
+                <li id="fu-hw-bullet" class="hidden font-semibold text-bc-blue">• +2 Rugged Samsung Tab Active 5 + SIM &amp; Cradles</li>
+                <li>• Future engineers/subbies locked at £59/mo</li>
+              </ul>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-100 text-xs">
+              <div class="flex justify-between font-bold text-bc-navy">
+                <span>Subtotal:</span>
+                <span id="fu-eng-sub">£118.00 / month</span>
+              </div>
+              <span id="fu-eng-save" class="text-[11px] font-semibold text-emerald-600 block mt-0.5">Saves £81.88 / mo (was £199.88)</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Office User (1 User) -->
+          <div class="bg-white border border-slate-200 rounded-2xl p-5 custom-shadow flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <span class="text-[10px] font-bold uppercase text-slate-500">1 Office User</span>
+                <span class="text-[10px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded-full">Save £40.94/user</span>
+              </div>
+              <h3 class="text-sm font-bold text-bc-navy mt-0.5">Back-Office Licence</h3>
+              <div class="mt-3 flex items-baseline gap-1.5">
+                <span class="text-2xl font-extrabold text-emerald-600">£59.00</span>
+                <span class="text-xs text-slate-500">/ user / mo</span>
+                <span class="text-xs text-slate-400 line-through">£99.94</span>
+              </div>
+              <ul class="mt-4 space-y-1.5 text-xs text-slate-600">
+                <li>• <strong>1 &times; £59.00</strong> = <strong>£59.00 / mo</strong></li>
+                <li>• Full help desk schedule, SLAs &amp; PPMs</li>
+                <li>• Custom contract prefixes (S-, C-, J-)</li>
+                <li>• Client rate cards &amp; branded quoting</li>
+                <li>• Future office hires locked at £59/mo</li>
+              </ul>
+            </div>
+            <div class="mt-5 pt-3 border-t border-slate-100 text-xs">
+              <div class="flex justify-between font-bold text-bc-navy">
+                <span>Subtotal:</span>
+                <span>£59.00 / month</span>
+              </div>
+              <span class="text-[11px] font-semibold text-emerald-600 block mt-0.5">Saves £40.94 / mo (was £99.94)</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Total Investment & Savings Summary -->
+          <div class="bg-gradient-to-br from-bc-navy to-bc-navyLight text-white rounded-2xl p-5 border-2 border-emerald-400/60 shadow-xl flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between">
+                <span id="fu-quote-badge" class="text-[10px] font-bold uppercase text-bc-sky">Quote 1 • Without Tablets</span>
+                <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-400 text-slate-900">3 Mos Free</span>
+              </div>
+              <h3 class="text-sm font-bold text-white mt-0.5">Total Monthly Investment</h3>
+              <div class="mt-3 flex items-baseline gap-1.5">
+                <span id="fu-total" class="text-3xl font-extrabold text-emerald-400">£310.00</span>
+                <span class="text-xs text-slate-300">/ mo</span>
+                <span id="fu-list-total" class="text-xs text-slate-400 line-through">£557.82</span>
+              </div>
+              <div class="mt-3 space-y-1.5 text-xs text-slate-200 bg-white/10 p-3 rounded-xl border border-white/10">
+                <div class="flex justify-between"><span>Monthly Saving:</span><strong id="fu-monthly-save" class="text-emerald-400">£247.82 / mo</strong></div>
+                <div class="flex justify-between"><span>Annual Saving:</span><strong id="fu-annual-save" class="text-emerald-400">£2,973.84 / yr</strong></div>
+                <div class="flex justify-between"><span>3 Months Free Bonus:</span><strong id="fu-free-bonus" class="text-amber-300">+£930.00 free</strong></div>
+                <div class="flex justify-between"><span>First Payment Date:</span><strong class="text-white">April 2027</strong></div>
+                <div class="flex justify-between"><span>Contract Term:</span><strong class="text-white">36 Months</strong></div>
+              </div>
+            </div>
+            <div class="mt-4 pt-3 border-t border-white/15 text-[11px] text-bc-sky flex justify-between items-center">
+              <span id="fu-footer-desc">2 Engineers + 1 Office + Premium</span>
+              <span id="fu-footer-price" class="text-emerald-300 font-bold">£310.00 / mo</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agreed Commercial Protections -->
+        <div class="mt-6 bg-white p-4 rounded-xl border border-slate-200 text-xs text-slate-600 grid grid-cols-1 md:grid-cols-3 gap-4">
+          <p><strong>• Rate-Locked Growth (Unlimited Hires):</strong> Start with 3 users in January (2 engineers + 1 office) and add your new office/help desk staff, engineers, and subcontractors at the exact same <strong>£59.00/user/mo</strong> rate throughout your 36-month term.</p>
+          <p><strong>• Free Xero Sync &amp; GPS Tracking:</strong> Two-way Xero integration (worth £125/mo) plus hardwired vehicle trackers and installation are included at £0 extra cost for the full 36 months.</p>
+          <p><strong>• 3 Months Free (First Payment April 2027):</strong> Sign in December 2026, get access within 24 hours to train over Christmas, launch 1st January, and pay £0 until April 2027.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Next Steps (Dark Navy Card) -->
+    <section class="py-12 bg-white border-b border-slate-200 fade-in-section" id="next-steps">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-bc-navy rounded-2xl p-6 sm:p-10 text-white shadow-xl">
+          <div class="max-w-3xl">
+            <span class="text-xs font-bold uppercase tracking-wider text-bc-sky">Action Plan</span>
+            <h2 class="text-2xl font-bold text-white tracking-tight mt-1">Confirmed Next Steps</h2>
+            <p class="text-xs text-slate-300 mt-1">Agreed timeline to get Fusion live for 1st January 2027.</p>
+
+            <div class="mt-6 space-y-3">
+              <div class="bg-bc-navyLight border border-white/10 rounded-xl p-3.5 flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-bc-blue text-white flex items-center justify-center font-bold text-xs flex-shrink-0">1</span>
+                <div class="flex-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <strong class="text-xs text-white">Send Written Proposal, Both Quotes &amp; Case Studies</strong>
+                    <span class="text-[10px] bg-white/10 text-bc-sky px-2 py-0.5 rounded">Matthew Fryer</span>
+                  </div>
+                  <p class="text-xs text-slate-300 mt-0.5">Issue this written proposal covering the 3-user starter pack (2 engineers + 1 office at £310/mo without tablets or £330/mo with 2 rugged tablets), alongside Pinnacle FM and Nene Group video case studies.</p>
+                </div>
+              </div>
+
+              <div class="bg-bc-navyLight border border-white/10 rounded-xl p-3.5 flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-bc-blue text-white flex items-center justify-center font-bold text-xs flex-shrink-0">2</span>
+                <div class="flex-1">
+                  <div class="flex items-center justify-between gap-2">
+                    <strong class="text-xs text-white">Internal Debrief &amp; Confirm Phone vs. Tablet Preference</strong>
+                    <span class="text-[10px] bg-white/10 text-bc-sky px-2 py-0.5 rounded">Aaron &amp; Barry</span>
+                  </div>
+                  <p class="text-xs text-slate-300 mt-0.5">Complete your remaining vendor calls today and confirm whether you prefer Quote 1 (existing phones) or Quote 2 (£10/mo rugged tablets + unlimited calls/texts/data SIMs).</p>
+                </div>
+              </div>
+
+              <div class="bg-bc-blue border border-bc-sky/40 rounded-xl p-3.5 flex items-start gap-3">
+                <span class="w-7 h-7 rounded-lg bg-white text-bc-navy flex items-center justify-center font-bold text-xs flex-shrink-0">3</span>
+                <div class="flex-1">
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                    <strong class="text-xs text-white">Follow-Up Call (Confirmed)</strong>
+                    <span class="text-xs font-bold px-2 py-0.5 rounded bg-white text-bc-navy">Tuesday, 8th Dec 2026 (From 3:00 PM)</span>
+                  </div>
+                  <p class="text-xs text-blue-100 mt-0.5">Catch up tomorrow afternoon after your morning site visit to answer any remaining questions and secure your December rate + 3 months free ahead of Christmas setup.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact Footer -->
+  <footer class="bg-white border-t border-slate-200 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-6 pb-6 border-b border-slate-200">
+        <div class="flex items-center gap-4 text-center sm:text-left">
+          <img src="https://media.licdn.com/dms/image/v2/D4E03AQEFRnvZcLSYQw/profile-displayphoto-scale_400_400/B4EZhax7dVGYAk-/0/1753869695926?e=1797465600&v=beta&t=Y2HpLLN_C_U0hX5B9EhEoSDl50IxJRm3ncqJ9-134wg" alt="Matthew Fryer" class="w-14 h-14 rounded-full object-cover border-2 border-bc-blue flex-shrink-0">
+          <div>
+            <h3 class="text-base font-bold text-bc-navy">Matthew Fryer</h3>
+            <p class="text-xs text-slate-500">Account Executive | BigChange</p>
+            <div class="flex items-center gap-3 mt-1.5 text-xs">
+              <a href="tel:07951081056" class="font-semibold text-bc-navy hover:text-bc-blue transition">07951 081 056</a>
+              <span class="text-slate-300">•</span>
+              <a href="mailto:matthew.fryer@bigchange.com" class="font-semibold text-bc-navy hover:text-bc-blue transition">matthew.fryer@bigchange.com</a>
+            </div>
+          </div>
+        </div>
+
+        <img src="https://cdn.prod.website-files.com/652cf498161daabd6b40ba1b/67ab22b71528288604bc325e_BigChange-Horz_RGB_EnergyBlue.svg" alt="BigChange" class="h-10 md:h-11 w-auto">
+      </div>
+
+      <div class="mt-4 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-2">
+        <p>© 2026 BigChange Ltd. Registered in the UK.</p>
+        <p>Prepared exclusively for Fusion • Demonstration &amp; Commercial Proposal</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Script -->
+  <script>
+    let currentTabIndex = 0;
+    const totalTabs = 7;
+
+    function switchTab(index) {
+      currentTabIndex = index;
+      const tabs = document.querySelectorAll('.nav-tab');
+      const panes = document.querySelectorAll('.tab-pane');
+
+      tabs.forEach((tab, i) => {
+        const dot = tab.querySelector('div');
+        if (i === index) {
+          tab.classList.add('active');
+          tab.classList.remove('hover:bg-white/10', 'text-slate-200');
+          if (dot) { dot.classList.add('bg-white'); dot.classList.remove('bg-bc-sky/60'); }
+        } else {
+          tab.classList.remove('active');
+          tab.classList.add('hover:bg-white/10', 'text-slate-200');
+          if (dot) { dot.classList.remove('bg-white'); dot.classList.add('bg-bc-sky/60'); }
+        }
+      });
+
+      panes.forEach((pane, i) => {
+        if (i === index) {
+          pane.classList.remove('hidden');
+          pane.classList.add('block');
+        } else {
+          pane.classList.add('hidden');
+          pane.classList.remove('block');
+        }
+      });
+    }
+
+    function nextTab() {
+      const nextIndex = (currentTabIndex + 1) % totalTabs;
+      switchTab(nextIndex);
+    }
+
+    function setQuote(option) {
+      const btnByod = document.getElementById('btn-hw-byod');
+      const btnTab = document.getElementById('btn-hw-tablet');
+      const engRate = document.getElementById('fu-eng-rate');
+      const engList = document.getElementById('fu-eng-list');
+      const engCalc = document.getElementById('fu-eng-calc');
+      const engSub = document.getElementById('fu-eng-sub');
+      const engSave = document.getElementById('fu-eng-save');
+      const hwBullet = document.getElementById('fu-hw-bullet');
+      const quoteBadge = document.getElementById('fu-quote-badge');
+      const totalEl = document.getElementById('fu-total');
+      const listTotalEl = document.getElementById('fu-list-total');
+      const monthlySaveEl = document.getElementById('fu-monthly-save');
+      const annualSaveEl = document.getElementById('fu-annual-save');
+      const freeBonusEl = document.getElementById('fu-free-bonus');
+      const footerDesc = document.getElementById('fu-footer-desc');
+      const footerPrice = document.getElementById('fu-footer-price');
+      const bannerYr1Save = document.getElementById('fu-banner-yr1-save');
+      const bannerTermSave = document.getElementById('fu-banner-term-save');
+
+      if (option === 'tablet') {
+        btnTab.classList.add('bg-bc-navy', 'text-white', 'shadow-sm');
+        btnTab.classList.remove('text-slate-600');
+        btnByod.classList.remove('bg-bc-navy', 'text-white', 'shadow-sm');
+        btnByod.classList.add('text-slate-600');
+
+        engRate.textContent = '£69.00';
+        engList.textContent = '£119.94';
+        engCalc.innerHTML = '• <strong>2 &times; £69.00</strong> = <strong>£138.00 / mo</strong>';
+        engSub.textContent = '£138.00 / month';
+        engSave.textContent = 'Saves £101.88 / mo (was £239.88)';
+        hwBullet.classList.remove('hidden');
+
+        quoteBadge.textContent = 'Quote 2 • With Rugged Tablets';
+        totalEl.textContent = '£330.00';
+        listTotalEl.textContent = '£597.82';
+        monthlySaveEl.textContent = '£267.82 / mo';
+        annualSaveEl.textContent = '£3,213.84 / yr';
+        freeBonusEl.textContent = '+£990.00 free';
+        footerDesc.textContent = '2 Eng + 2 Tabs + 1 Off + Premium';
+        footerPrice.textContent = '£330.00 / mo';
+        bannerYr1Save.textContent = '£4,203.84 / yr';
+        bannerTermSave.textContent = '£10,631.52 saved over 36-month term';
+      } else {
+        btnByod.classList.add('bg-bc-navy', 'text-white', 'shadow-sm');
+        btnByod.classList.remove('text-slate-600');
+        btnTab.classList.remove('bg-bc-navy', 'text-white', 'shadow-sm');
+        btnTab.classList.add('text-slate-600');
+
+        engRate.textContent = '£59.00';
+        engList.textContent = '£99.94';
+        engCalc.innerHTML = '• <strong>2 &times; £59.00</strong> = <strong>£118.00 / mo</strong>';
+        engSub.textContent = '£118.00 / month';
+        engSave.textContent = 'Saves £81.88 / mo (was £199.88)';
+        hwBullet.classList.add('hidden');
+
+        quoteBadge.textContent = 'Quote 1 • Without Tablets';
+        totalEl.textContent = '£310.00';
+        listTotalEl.textContent = '£557.82';
+        monthlySaveEl.textContent = '£247.82 / mo';
+        annualSaveEl.textContent = '£2,973.84 / yr';
+        freeBonusEl.textContent = '+£930.00 free';
+        footerDesc.textContent = '2 Engineers + 1 Office + Premium';
+        footerPrice.textContent = '£310.00 / mo';
+        bannerYr1Save.textContent = '£3,903.84 / yr';
+        bannerTermSave.textContent = '£9,851.52 saved over 36-month term';
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+
+      document.querySelectorAll('.fade-in-section').forEach(section => {
+        observer.observe(section);
+      });
+    });
+  </script>
+</body>
+</html>
